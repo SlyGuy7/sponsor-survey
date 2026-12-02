@@ -188,3 +188,5 @@ Responses are anonymous unless the respondent enters contact details on the last
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Maintained by [SlyGuy7](https://github.com/SlyGuy7).
